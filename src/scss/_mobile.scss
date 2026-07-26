@@ -143,6 +143,30 @@
 }
 // Smartphones
 @include mediaSm {
+  .header {
+    padding: 0 1.2rem;
+  }
+  .logo-search {
+    height: auto;
+    min-height: 7rem;
+    gap: 0.5rem;
+    .logo span {
+      display: none;
+    }
+    .search-bar {
+      min-width: 0;
+      input {
+        margin-left: 0;
+      }
+      button {
+        padding-inline: 1rem;
+      }
+    }
+  }
+  .navigation .nav-bar {
+    width: 100%;
+    padding-inline: 0;
+  }
   .collections-container{
     grid-template-columns: 1fr;
     .collection{
